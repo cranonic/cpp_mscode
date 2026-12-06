@@ -1,0 +1,39 @@
+{
+  "id": "language-support.cpp",
+  "name": "C/C++",
+  "description": "C/C++ IntelliSense, debugging, and code formatting.",
+  "version": "1.0.3",
+  "category": "Language Support",
+  "tags": ["c", "cpp", "c++"],
+  "activates": ["c", "cpp"],
+  "icon": "image/icon.png",
+  "iconColor": "#00599C11",
+  "main": "dist/main.js",
+  "source": "main.js",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE.txt",
+  "contributes": {
+    "languages": [
+      { "id": "c", "extensions": [".c", ".h"], "aliases": ["C"] },
+      { "id": "cpp", "extensions": [".cpp", ".hpp", ".cc", ".cxx"], "aliases": ["C++", "Cpp"] }
+    ],
+    "configuration": {
+      "lsp.c.enabled": {
+        "type": "boolean", "default": true, "description": "Enable C Language Features."
+      },
+      "lsp.cpp.enabled": {
+        "type": "boolean", "default": true, "description": "Enable C/C++ Language Features."
+      },
+      "lsp.cpp.signatureHelp": {
+        "type": "boolean", "default": true, "description": "Show signature help for C/C++ parameters."
+      },
+      "lsp.cpp.clangdBackgroundIndex": {
+        "type": "boolean", "default": true, "description": "Enable clangd background indexing for faster searches."
+      },
+      "lsp.cpp.clangdCompileCommands": {
+        "type": "string", "default": "", "description": "Path to compile_commands.json directory."
+      }
+    }
+  }
+}
