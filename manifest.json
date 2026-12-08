@@ -2,7 +2,7 @@
   "id": "language-support.cpp",
   "name": "C/C++",
   "description": "C/C++ IntelliSense, debugging, and code formatting.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "category": "Language Support",
   "tags": ["c", "cpp", "c++"],
   "activates": ["c", "cpp"],
